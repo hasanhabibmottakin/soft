@@ -1,3 +1,7 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Xi_Ga5oBNnOkwJLWkhKP" tvg-logo="https://assets-prod.services.toffeelive.com/Xi_Ga5oBNnOkwJLWkhKP/posters/ef2899d5-1ae0-4fee-aee5-45f9b0b3ba80.png" group-title="Live Action",Somoy TV
-https://prod-linear-media.toffeelive.com/cdn/live/somoy_tv/playlist.m3u8?edge-cache-token=Expires=1797706826~Starts=1797703226~URLPrefix=aHR0cHM6Ly9wcm9kLWxpbmVhci1tZWRpYS50b2ZmZWVsaXZlLmNvbQ~Data=eyJzdWJzY3JpYmVyX2lkIjoiOTRiZTQyZjktMWQ3Mi00ZDQwLWJhNzgtNmRmOTdlOGVhM2QzIn0~Signature=rpi0CAZnF0X48IwVLgo21E9PxVJvyIoiNdWJOPf2gz1Dk3540fW2a2wF_98lePtNPErO-q1e0iLknRQ-sk8lDQ
+#EXTINF:-1,Dangal
+https://streams.tangotv.in/DANGAL/ORIGIN/index.m3u8
+#EXTINF:-1,Shemaroo TV
+https://streams.tangotv.in/SHEMAROOTV/ORIGIN/index.m3u8
+#EXTINF:-1,Dangal 2
+https://streams.tangotv.in/DANGAL2/ORIGIN/index.m3u8

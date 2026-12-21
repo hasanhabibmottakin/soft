@@ -1,7 +1,3 @@
 #EXTM3U
-#EXTINF:-1,Dangal
-https://dzkyvlfyge.erbvr.com/PeaceTvBangla/index.m3u8
-#EXTINF:-1,Shemaroo TV
-https://streams.tangotv.in/SHEMAROOTV/ORIGIN/index.m3u8
-#EXTINF:-1,Dangal 2
-https://streams.tangotv.in/DANGAL2/ORIGIN/index.m3u8
+#EXTINF:-1,Amar Bangla
+http://115.187.41.216:8080/amarbangla.ts
